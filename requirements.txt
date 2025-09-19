@@ -1,0 +1,15 @@
+streamlit
+langchain
+langchain-community
+langchain-core
+faiss-cpu
+sentence-transformers
+transformers
+pymupdf
+pdfplumber
+pytesseract
+camelot-py[cv]
+tabula-py
+gradio
+tiktoken
+google-generativeai
